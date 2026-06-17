@@ -1,0 +1,24 @@
+# MATLAB temporary/autosave files
+*.asv
+*.m~
+*.tmp
+
+# Generated outputs
+output/
+outputs/
+results/
+figures/generated/
+
+# Large MATLAB data files - only ignore if they are not required
+*.mat
+
+# External libraries
+LSSVMlab/
+svm/
+
+# macOS files
+.DS_Store
+
+# MATLAB generated folders
+slprj/
+codegen/
