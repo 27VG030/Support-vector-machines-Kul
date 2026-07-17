@@ -1,3 +1,7 @@
+# Ignore macOS metadata
+.DS_Store
+**/.DS_Store
+
 # Ignore toolbox and lecture documents
 LSSVMlab/
 svm/
@@ -9,3 +13,7 @@ svm/
 
 # Ignore data files
 *.mat
+
+# Ignore the specific plots directory
+Session1/Plots/
+*.png
